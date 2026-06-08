@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hello Princess MK 👑</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Dancing+Script:wght@700&family=Pacifico&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --pink: #ff2d78;
+      --hot-pink: #ff0066;
+      --gold: #ffd700;
+      --leopard-bg: #1a0a00;
+      --cream: #fff5e1;
+      --purple: #9b00ff;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      background-color: var(--leopard-bg);
+      background-image:
+        radial-gradient(ellipse 18px 12px at 10% 8%, #c68000 70%, transparent 75%),
+        radial-gradient(ellipse 14px 9px at 20% 22%, #8b4500 70%, transparent 75%),
+        radial-gradient(ellipse 20px 13px at 35% 5%, #b36000 70%, transparent 75%),
+        radial-gradient(ellipse 16px 10px at 50% 18%, #7a3800 70%, transparent 75%),
+        radial-gradient(ellipse 12px 8px at 65% 3%, #c68000 70%, transparent 75%),
+        radial-gradient(ellipse 18px 12px at 78% 12%, #8b4500 70%, transparent 75%),
+        radial-gradient(ellipse 14px 9px at 90% 25%, #b36000 70%, transparent 75%),
+        radial-gradient(ellipse 20px 13px at 5% 35%, #7a3800 70%, transparent 75%),
+        radial-gradient(ellipse 16px 10px at 22% 42%, #c68000 70%, transparent 75%),
+        radial-gradient(ellipse 12px 8px at 40% 38%, #8b4500 70%, transparent 75%),
+        radial-gradient(ellipse 18px 12px at 55% 48%, #b36000 70%, transparent 75%),
+        radial-gradient(ellipse 20px 14px at 70% 40%, #7a3800 70%, transparent 75%),
+        radial-gradient(ellipse 15px 10px at 85% 50%, #c68000 70%, transparent 75%),
+        radial-gradient(ellipse 13px 9px at 8% 60%, #8b4500 70%, transparent 75%),
+        radial-gradient(ellipse 19px 13px at 28% 65%, #b36000 70%, transparent 75%),
+        radial-gradient(ellipse 16px 11px at 45% 72%, #7a3800 70%, transparent 75%),
+        radial-gradient(ellipse 14px 9px at 60% 58%, #c68000 70%, transparent 75%),
+        radial-gradient(ellipse 22px 15px at 75% 68%, #8b4500 70%, transparent 75%),
+        radial-gradient(ellipse 12px 8px at 92% 62%, #b36000 70%, transparent 75%),
+        radial-gradient(ellipse 18px 12px at 15% 80%, #7a3800 70%, transparent 75%),
+        radial-gradient(ellipse 16px 10px at 32% 85%, #c68000 70%, transparent 75%),
+        radial-gradient(ellipse 20px 13px at 50% 90%, #8b4500 70%, transparent 75%),
+        radial-gradient(ellipse 14px 9px at 68% 78%, #b36000 70%, transparent 75%),
+        radial-gradient(ellipse 18px 12px at 82% 88%, #7a3800 70%, transparent 75%),
+        radial-gradient(ellipse 15px 10px at 95% 75%, #c68000 70%, transparent 75%);
+      background-size: 120px 100px;
+      font-family: 'Dancing Script', cursive;
+      overflow-x: hidden;
+      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ctext y='20' font-size='20'%3E👑%3C/text%3E%3C/svg%3E"), auto;
+    }
+
+    /* Floating diamonds / sparkles */
+    .sparkle {
+      position: fixed;
+      pointer-events: none;
+      font-size: 1.4rem;
+      animation: floatUp 6s linear infinite;
+      opacity: 0.7;
+      z-index: 0;
+    }
+    @keyframes floatUp {
+      0% { transform: translateY(100vh) rotate(0deg); opacity: 0.7; }
+      100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* Header */
+    .header {
+      padding: 30px 20px 10px;
+      position: relative;
+    }
+
+    .crown-emoji {
+      font-size: 3.5rem;
+      display: block;
+      animation: bounce 1.5s ease-in-out infinite;
+    }
+    @keyframes bounce {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: clamp(2rem, 6vw, 3.5rem);
+      color: var(--gold);
+      text-shadow: 0 0 20px #ff2d78, 0 0 40px #ff0066, 3px 3px 0 #8b0000;
+      letter-spacing: 2px;
+      animation: glitter 2s ease-in-out infinite alternate;
+    }
+    @keyframes glitter {
+      from { text-shadow: 0 0 20px #ff2d78, 0 0 40px #ff0066, 3px 3px 0 #8b0000; }
+      to   { text-shadow: 0 0 30px #ffd700, 0 0 60px #ff69b4, 3px 3px 0 #4a0000; }
+    }
+
+    .subtitle {
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.3rem;
+      color: #ffb3d9;
+      margin-top: 6px;
+      letter-spacing: 1px;
+    }
+
+    /* Input section */
+    .bet-section {
+      background: linear-gradient(135deg, rgba(255,45,120,0.2), rgba(155,0,255,0.2));
+      border: 3px solid var(--hot-pink);
+      border-radius: 20px;
+      padding: 20px;
+      margin: 20px 0;
+      box-shadow: 0 0 30px rgba(255,0,102,0.4), inset 0 0 20px rgba(255,215,0,0.05);
+      backdrop-filter: blur(5px);
+    }
+
+    .bet-label {
+      font-family: 'Playfair Display', serif;
+      color: var(--gold);
+      font-size: 1.2rem;
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .bet-input-row {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .bet-input {
+      background: rgba(255,255,255,0.1);
+      border: 2px solid var(--gold);
+      border-radius: 30px;
+      color: #fff;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      padding: 10px 24px;
+      width: 160px;
+      text-align: center;
+      outline: none;
+      transition: box-shadow 0.3s;
+    }
+    .bet-input:focus {
+      box-shadow: 0 0 20px var(--gold);
+    }
+    .bet-input::placeholder { color: rgba(255,215,0,0.5); }
+
+    .euro-sign {
+      color: var(--gold);
+      font-size: 2rem;
+      font-family: 'Playfair Display', serif;
+      font-weight: 900;
+    }
+
+    .spin-btn {
+      display: block;
+      margin: 16px auto 0;
+      background: linear-gradient(135deg, var(--hot-pink), var(--purple));
+      border: 3px solid var(--gold);
+      border-radius: 50px;
+      color: #fff;
+      font-family: 'Pacifico', cursive;
+      font-size: 1.3rem;
+      padding: 14px 40px;
+      cursor: pointer;
+      box-shadow: 0 0 25px rgba(255,0,102,0.6), 0 6px 20px rgba(0,0,0,0.4);
+      transition: transform 0.2s, box-shadow 0.2s;
+      letter-spacing: 1px;
+    }
+    .spin-btn:hover:not(:disabled) {
+      transform: scale(1.07) rotate(-1deg);
+      box-shadow: 0 0 40px rgba(255,215,0,0.8), 0 8px 30px rgba(0,0,0,0.5);
+    }
+    .spin-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+    /* Wheel */
+    .wheel-section {
+      position: relative;
+      margin: 10px auto;
+      width: 320px;
+      height: 320px;
+    }
+
+    #wheel-canvas {
+      border-radius: 50%;
+      box-shadow: 0 0 40px rgba(255,0,102,0.7), 0 0 80px rgba(255,215,0,0.3);
+      border: 5px solid var(--gold);
+    }
+
+    .wheel-pointer {
+      position: absolute;
+      top: -22px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 2.5rem;
+      filter: drop-shadow(0 4px 8px rgba(255,0,102,0.8));
+      z-index: 10;
+    }
+
+    .wheel-center {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 44px;
+      height: 44px;
+      background: radial-gradient(circle, #ffd700, #ff8c00);
+      border-radius: 50%;
+      border: 3px solid #fff;
+      box-shadow: 0 0 15px rgba(255,215,0,0.8);
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+    }
+
+    /* Result overlay */
+    .result-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 0, 20, 0.92);
+      z-index: 100;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+      animation: fadeIn 0.5s ease;
+    }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+    .result-overlay.active { display: flex; }
+
+    .result-card {
+      background: linear-gradient(135deg, #2a0015, #1a0030);
+      border: 4px solid var(--gold);
+      border-radius: 30px;
+      padding: 30px 40px;
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 0 60px rgba(255,215,0,0.5), 0 0 120px rgba(255,0,102,0.3);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .result-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 20px,
+        rgba(255,215,0,0.03) 20px,
+        rgba(255,215,0,0.03) 40px
+      );
+    }
+
+    .winner-img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 5px solid var(--gold);
+      box-shadow: 0 0 30px rgba(255,215,0,0.7);
+      object-fit: cover;
+      margin-bottom: 16px;
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%,100% { box-shadow: 0 0 30px rgba(255,215,0,0.7); }
+      50% { box-shadow: 0 0 60px rgba(255,215,0,1), 0 0 100px rgba(255,0,102,0.5); }
+    }
+
+    /* Placeholder princess since we need a real image URL */
+    .princess-placeholder {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 5px solid var(--gold);
+      box-shadow: 0 0 30px rgba(255,215,0,0.7);
+      margin: 0 auto 16px;
+      background: linear-gradient(135deg, #ff69b4, #9b00ff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 5rem;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    .result-congrats {
+      font-family: 'Pacifico', cursive;
+      font-size: 1.8rem;
+      color: var(--gold);
+      text-shadow: 0 0 20px #ffd700;
+      margin-bottom: 8px;
+    }
+
+    .result-amount {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.5rem;
+      font-weight: 900;
+      color: var(--hot-pink);
+      text-shadow: 0 0 30px rgba(255,0,102,0.8);
+      margin-bottom: 10px;
+    }
+
+    .result-messages {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 20px;
+    }
+
+    .result-msg {
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.4rem;
+      color: #ffb3d9;
+      text-shadow: 0 0 10px rgba(255,180,200,0.5);
+    }
+
+    .close-btn {
+      background: linear-gradient(135deg, var(--gold), #ff8c00);
+      border: none;
+      border-radius: 50px;
+      color: #1a0a00;
+      font-family: 'Pacifico', cursive;
+      font-size: 1.1rem;
+      padding: 12px 35px;
+      cursor: pointer;
+      font-weight: 900;
+      transition: transform 0.2s;
+      box-shadow: 0 4px 20px rgba(255,215,0,0.5);
+    }
+    .close-btn:hover { transform: scale(1.05); }
+
+    /* Confetti */
+    .confetti-piece {
+      position: fixed;
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      animation: confettiFall linear forwards;
+      pointer-events: none;
+      z-index: 200;
+    }
+    @keyframes confettiFall {
+      0% { transform: translateY(-20px) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+    }
+
+    /* Bottom gems decoration */
+    .gems-row {
+      font-size: 1.5rem;
+      letter-spacing: 8px;
+      margin: 10px 0;
+      animation: shimmer 3s ease-in-out infinite;
+    }
+    @keyframes shimmer {
+      0%,100% { opacity: 0.7; }
+      50% { opacity: 1; filter: brightness(1.3); }
+    }
+
+    .nicki-quote {
+      font-family: 'Dancing Script', cursive;
+      color: #ffb3d9;
+      font-size: 0.95rem;
+      margin: 8px 0;
+      font-style: italic;
+      opacity: 0.8;
+    }
+
+    /* image upload hint */
+    .img-hint {
+      font-size: 0.75rem;
+      color: rgba(255,179,217,0.5);
+      margin-top: 4px;
+      font-family: sans-serif;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Floating sparkles -->
+<div id="sparkles"></div>
+
+<div class="container">
+  <div class="header">
+    <span class="crown-emoji">👑</span>
+    <h1>Hello Princess MK</h1>
+    <p class="subtitle">✨ La roue du destin te réserve des surprises, babe ✨</p>
+    <div class="gems-row">💎🌸💅🏽🐆💖👠💎</div>
+    <p class="nicki-quote">"I am not a word, I am not a line, I am not a girl — I'm a princess."</p>
+  </div>
+
+  <div class="bet-section">
+    <span class="bet-label">💅 Combien tu veux gagner, queen ? 💅</span>
+    <div class="bet-input-row">
+      <input
+        type="number"
+        id="betInput"
+        class="bet-input"
+        placeholder="100"
+        min="1"
+        max="999999"
+      />
+      <span class="euro-sign">€</span>
+    </div>
+    <button class="spin-btn" id="spinBtn" onclick="startSpin()">
+      🐆 TOURNE LA ROUE, PRINCESS ! 🐆
+    </button>
+  </div>
+
+  <div class="gems-row">🌸✨💖✨🌸</div>
+
+  <!-- Wheel -->
+  <div class="wheel-section">
+    <div class="wheel-pointer">⬇️</div>
+    <canvas id="wheel-canvas" width="310" height="310"></canvas>
+    <div class="wheel-center">👑</div>
+  </div>
+
+  <div class="gems-row">💎🌸💅🏽🐆💖👠💎</div>
+  <p class="nicki-quote">~ Spun by Princess MK ~</p>
+</div>
+
+<!-- Result Overlay -->
+<div class="result-overlay" id="resultOverlay">
+  <div class="result-card">
+    <div class="gems-row">🌸💎👑💎🌸</div>
+
+    <!-- Replace the src below with a real photo of Princilia! -->
+    <img
+      id="winnerImg"
+      class="winner-img"
+      src="https://i.imgur.com/placeholder.png"
+      alt="Princilia"
+      onerror="this.style.display='none'; document.getElementById('princessEmoji').style.display='flex';"
+    />
+    <div class="princess-placeholder" id="princessEmoji" style="display:none;">👸🏽</div>
+
+    <div class="result-messages">
+      <p class="result-msg">🎉 Bon anniversaire jeune ! 🎉</p>
+      <p class="result-msg">🛍️ Bon soldes, princess ! 🛍️</p>
+    </div>
+
+    <div class="result-congrats">FÉLICITATIONS !</div>
+
+    <div class="result-amount" id="resultAmount">75 €</div>
+
+    <p class="result-msg" style="font-size:1.1rem; color:#ffd700; margin-bottom:16px;">
+      Tu as gagné <strong>75€</strong> 💰<br/>
+      <span style="font-size:0.9rem; color:#ffb3d9;">(peu importe ta mise, c'est le montant officiel 👑)</span>
+    </p>
+
+    <button class="close-btn" onclick="closeResult()">💅 MERCI QUEEN 💅</button>
+    <div class="gems-row" style="margin-top:16px;">🐆💖🌸💖🐆</div>
+  </div>
+</div>
+
+<script>
+  // === SPARKLES ===
+  const sparkleEmojis = ['💖','✨','💎','🌸','👑','🐆','💅','💗','⭐','🎀'];
+  function makeSparkle() {
+    const el = document.createElement('div');
+    el.className = 'sparkle';
+    el.textContent = sparkleEmojis[Math.floor(Math.random() * sparkleEmojis.length)];
+    el.style.left = Math.random() * 100 + 'vw';
+    el.style.animationDuration = (4 + Math.random() * 5) + 's';
+    el.style.animationDelay = (Math.random() * 3) + 's';
+    el.style.fontSize = (0.9 + Math.random() * 1.2) + 'rem';
+    document.getElementById('sparkles').appendChild(el);
+    setTimeout(() => el.remove(), 9000);
+  }
+  setInterval(makeSparkle, 600);
+
+  // === WHEEL ===
+  const canvas = document.getElementById('wheel-canvas');
+  const ctx = canvas.getContext('2d');
+  const cx = canvas.width / 2;
+  const cy = canvas.height / 2;
+  const radius = cx - 8;
+
+  // All segments look like random big amounts but result is ALWAYS 75€
+  const segments = [
+    { label: '500€', color: '#ff2d78' },
+    { label: '1000€', color: '#9b00ff' },
+    { label: '75€', color: '#ffd700' },
+    { label: '250€', color: '#ff69b4' },
+    { label: '5000€', color: '#c0008f' },
+    { label: '150€', color: '#ff0066' },
+    { label: '750€', color: '#7b00d4' },
+    { label: '2000€', color: '#ff1493' },
+    { label: '300€', color: '#ff6eb4' },
+    { label: '10000€', color: '#9400d3' },
+    { label: '400€', color: '#ff2d78' },
+    { label: '800€', color: '#da00ff' },
+  ];
+
+  const numSeg = segments.length;
+  const arc = (2 * Math.PI) / numSeg;
+
+  let currentAngle = 0;
+  let spinning = false;
+
+  function drawWheel(angle) {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    // Leopard-pattern outer ring
+    ctx.beginPath();
+    ctx.arc(cx, cy, radius + 6, 0, 2 * Math.PI);
+    ctx.fillStyle = '#c68000';
+    ctx.fill();
+
+    for (let i = 0; i < numSeg; i++) {
+      const start = angle + i * arc;
+      const end = start + arc;
+      const seg = segments[i];
+
+      // Slice
+      ctx.beginPath();
+      ctx.moveTo(cx, cy);
+      ctx.arc(cx, cy, radius, start, end);
+      ctx.closePath();
+      ctx.fillStyle = seg.color;
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(255,215,0,0.6)';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      // Leopard spot overlay
+      ctx.save();
+      ctx.clip();
+      const midAngle = start + arc / 2;
+      const spotX = cx + (radius * 0.6) * Math.cos(midAngle);
+      const spotY = cy + (radius * 0.6) * Math.sin(midAngle);
+      const grad = ctx.createRadialGradient(spotX, spotY, 0, spotX, spotY, 18);
+      grad.addColorStop(0, 'rgba(0,0,0,0.2)');
+      grad.addColorStop(1, 'transparent');
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.ellipse(spotX, spotY, 14, 9, midAngle, 0, 2 * Math.PI);
+      ctx.fill();
+      ctx.restore();
+
+      // Label
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.rotate(start + arc / 2);
+      ctx.textAlign = 'right';
+      ctx.fillStyle = '#ffffff';
+      ctx.shadowColor = '#000';
+      ctx.shadowBlur = 4;
+      ctx.font = 'bold 13px "Playfair Display", serif';
+      ctx.fillText(seg.label, radius - 10, 5);
+      ctx.restore();
+    }
+
+    // Inner gold circle glow
+    const grd = ctx.createRadialGradient(cx, cy, 0, cx, cy, 28);
+    grd.addColorStop(0, '#fff3c0');
+    grd.addColorStop(1, '#ffaa00');
+    ctx.beginPath();
+    ctx.arc(cx, cy, 24, 0, 2 * Math.PI);
+    ctx.fillStyle = grd;
+    ctx.fill();
+    ctx.strokeStyle = '#fff';
+    ctx.lineWidth = 3;
+    ctx.stroke();
+  }
+
+  drawWheel(0);
+
+  // === SPIN LOGIC ===
+  // The wheel always lands on segment index 2 (the "75€" segment)
+  // which is visually labeled 75€ to be honest but the REAL gimmick
+  // is that whatever amount they enter, they always WIN 75€.
+
+  function startSpin() {
+    const betVal = parseFloat(document.getElementById('betInput').value);
+    if (!betVal || betVal <= 0) {
+      shakeInput();
+      return;
+    }
+    if (spinning) return;
+    spinning = true;
+    document.getElementById('spinBtn').disabled = true;
+
+    // We want to land on segment index 2 (75€).
+    // Pointer is at TOP (angle = -π/2 in canvas coords = 270° from right).
+    // A segment i starts at angle: currentAngle + i * arc
+    // Pointer hits the segment whose range includes -π/2 (top of canvas).
+    // Let's compute target: center of segment 2 should be at top (pointing down pointer = top of wheel).
+    const targetSegIndex = 2;
+    const targetCenterAngle = -(Math.PI / 2); // top of wheel
+    // We need: currentAngle + targetSegIndex * arc + arc/2 = targetCenterAngle + k*2π
+    // => currentAngle = targetCenterAngle - targetSegIndex*arc - arc/2 + k*2π
+    const spins = 6 + Math.floor(Math.random() * 4); // 6-9 full rotations
+    const extraAngle = targetCenterAngle - (targetSegIndex * arc + arc / 2);
+    const totalRotation = spins * 2 * Math.PI + extraAngle - currentAngle;
+    const finalAngle = currentAngle + totalRotation;
+
+    const duration = 5000 + Math.random() * 1500;
+    const startTime = performance.now();
+    const startAngle = currentAngle;
+
+    function easeOut(t) {
+      return 1 - Math.pow(1 - t, 4);
+    }
+
+    function animate(now) {
+      const elapsed = now - startTime;
+      const t = Math.min(elapsed / duration, 1);
+      currentAngle = startAngle + (finalAngle - startAngle) * easeOut(t);
+      drawWheel(currentAngle);
+
+      if (t < 1) {
+        requestAnimationFrame(animate);
+      } else {
+        currentAngle = finalAngle % (2 * Math.PI);
+        spinning = false;
+        document.getElementById('spinBtn').disabled = false;
+        setTimeout(showResult, 400);
+      }
+    }
+
+    requestAnimationFrame(animate);
+  }
+
+  function shakeInput() {
+    const input = document.getElementById('betInput');
+    input.style.animation = 'none';
+    input.offsetHeight;
+    input.style.animation = 'shake 0.4s ease';
+    input.style.borderColor = '#ff0000';
+    setTimeout(() => {
+      input.style.borderColor = 'var(--gold)';
+    }, 1000);
+  }
+
+  // Add shake keyframe via JS
+  const style = document.createElement('style');
+  style.textContent = `@keyframes shake {
+    0%,100% { transform: translateX(0); }
+    20% { transform: translateX(-8px); }
+    40% { transform: translateX(8px); }
+    60% { transform: translateX(-5px); }
+    80% { transform: translateX(5px); }
+  }`;
+  document.head.appendChild(style);
+
+  function showResult() {
+    document.getElementById('resultAmount').textContent = '75 €';
+    document.getElementById('resultOverlay').classList.add('active');
+    launchConfetti();
+  }
+
+  function closeResult() {
+    document.getElementById('resultOverlay').classList.remove('active');
+  }
+
+  // === CONFETTI ===
+  function launchConfetti() {
+    const colors = ['#ff2d78','#ffd700','#ff69b4','#9b00ff','#fff','#ff0066','#c0008f'];
+    for (let i = 0; i < 120; i++) {
+      const c = document.createElement('div');
+      c.className = 'confetti-piece';
+      c.style.left = Math.random() * 100 + 'vw';
+      c.style.top = '-10px';
+      c.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+      c.style.width = (6 + Math.random() * 8) + 'px';
+      c.style.height = (6 + Math.random() * 8) + 'px';
+      c.style.borderRadius = Math.random() > 0.5 ? '50%' : '2px';
+      c.style.animationDuration = (2 + Math.random() * 3) + 's';
+      c.style.animationDelay = (Math.random() * 1) + 's';
+      document.body.appendChild(c);
+      setTimeout(() => c.remove(), 5000);
+    }
+  }
+
+  // Allow Enter key to spin
+  document.getElementById('betInput').addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') startSpin();
+  });
+</script>
+</body>
+</html>
